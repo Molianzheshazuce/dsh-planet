@@ -1,0 +1,15 @@
+# Build output / local release artifacts
+build/
+release/
+*.log
+*.class
+
+# IDE / local temp files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Keep workshop user data out of the repository
+saves/
+workshop.json

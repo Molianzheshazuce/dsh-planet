@@ -1,0 +1,4338 @@
+[
+ [
+  "\n\n是否仍然绑定？",
+  "\n\nStill bound?"
+ ],
+ [
+  "\n星球队伍：我方 ",
+  "\nPlanet team: Our side "
+ ],
+ [
+  "\n绑定后进入区块将没有可用核心。\n\n是否仍然绑定？",
+  "\nThere will be no available cores when entering the sector after binding.\n\nStill bound?"
+ ],
+ [
+  "  [accent](当前)",
+  "  [accent](current)"
+ ],
+ [
+  "  [gray](内置)",
+  "  [gray](built-in)"
+ ],
+ [
+  "  [gray](自定义)",
+  "  [gray](custom)"
+ ],
+ [
+  "  ·  自定义",
+  "  ·  Custom"
+ ],
+ [
+  " / 敌方 ",
+  " /enemy "
+ ],
+ [
+  " · 半径 ",
+  " · Radius "
+ ],
+ [
+  " · 后坐力槽 ",
+  " · Recoil tank "
+ ],
+ [
+  " · 未添加",
+  " · Not added"
+ ],
+ [
+  " · 母星 ",
+  " · Home planet "
+ ],
+ [
+  " · 自定义科技树",
+  " · Custom Tech Tree"
+ ],
+ [
+  " · 规则只作用于当前区块",
+  " · Rules only apply to the current sector"
+ ],
+ [
+  " · 随后坐",
+  " · Sit next"
+ ],
+ [
+  " · 随预热展开",
+  " · Expands with preheating"
+ ],
+ [
+  " — Custom Workshop JSON 模组导出\n\n",
+  " — Custom Workshop JSON mod export\n\n"
+ ],
+ [
+  " 个。",
+  " indivual."
+ ],
+ [
+  " 个区块没有可用地图，已保留为未绑定。",
+  " Chunks have no available maps and have been left unbound."
+ ],
+ [
+  " 个绑定区块。\n\n",
+  " binding sector.\n\n"
+ ],
+ [
+  " 个（「原版内容」可从原版与 MOD 兵种复制）",
+  " (copy vanilla or mod units via “Vanilla / Mod content”)"
+ ],
+ [
+  " 个（「原版内容」可从原版与 MOD 建筑复制）",
+  " (copy vanilla or mod blocks via “Vanilla / Mod content”)"
+ ],
+ [
+  " 加入科技树",
+  " Join the tech tree"
+ ],
+ [
+  " 区块 · 半径 ",
+  " sector · radius "
+ ],
+ [
+  " 层",
+  " layer"
+ ],
+ [
+  " 已绑定地图",
+  " Map bound"
+ ],
+ [
+  " 帧",
+  " frame"
+ ],
+ [
+  " 帧）",
+  " frame)"
+ ],
+ [
+  " 显示",
+  " show"
+ ],
+ [
+  " 条、内容名称 ",
+  " Article, content name "
+ ],
+ [
+  " 条、工坊界面译文 ",
+  " Tiao, workshop interface translation "
+ ],
+ [
+  " 格",
+  " grid"
+ ],
+ [
+  " 格  ·  热量需求 ",
+  " Grid · Calorie Requirements "
+ ],
+ [
+  " 格 · 已添加 ",
+  " grid · added "
+ ],
+ [
+  " 格式不正确，请填写 6/8 位十六进制颜色。",
+  " Incorrect format, please fill in 6/8 digit hexadecimal color."
+ ],
+ [
+  " 此类别会出现在游戏内建造栏。",
+  " This category will appear in the in-game construction bar."
+ ],
+ [
+  " 的地图文件缺失，已跳过。",
+  " The map file is missing and has been skipped."
+ ],
+ [
+  " 的绑定",
+  " binding"
+ ],
+ [
+  " 的规则已保存",
+  " of rules saved"
+ ],
+ [
+  " 的颜色值无效。",
+  " The color value is invalid."
+ ],
+ [
+  " 秒",
+  " Second"
+ ],
+ [
+  " 秒  ·  射程 ",
+  " seconds · range "
+ ],
+ [
+  " 获得该物品则显示",
+  " Obtaining this item will display"
+ ],
+ [
+  " 项",
+  " item"
+ ],
+ [
+  " 项当前未安装内容的科技。",
+  " This technology does not currently have content installed."
+ ],
+ [
+  " 项（「原版内容」可复制原版与 MOD 内容）",
+  " Item (\"Original Content\" can copy the original and MOD content)"
+ ],
+ [
+  " 项（与其他星球共享解锁状态）。",
+  " item (shares unlocked status with other planets)."
+ ],
+ [
+  "## 与 DSH 单文件导出的区别\n\n",
+  "## Differences from DSH single file export\n\n"
+ ],
+ [
+  "## 文件说明\n\n",
+  "## File description\n\n"
+ ],
+ [
+  "## 直接使用\n\n",
+  "## Use directly\n\n"
+ ],
+ [
+  "## 编辑提示\n\n",
+  "## Editing Tips\n\n"
+ ],
+ [
+  "- DSH 的自定义星球网格（绘制贴图）、星环、专属科技树、DSH 区块规则、数据目录导出等，只在「导出星球 → DSH 单文件」里完整保留。\n",
+  "- DSH's custom planet grid (texture drawing), star rings, exclusive technology trees, DSH sector rules, data directory export, etc. are only fully retained in \"Export Planet → DSH Single File\".\n"
+ ],
+ [
+  "- `content/planets/planet.json` — 星球定义：半径、轨道、颜色、大气、网格（`mesh`）与云层（`cloudMesh`）。\n",
+  "- `content/planets/planet.json` — Planet definition: radius, orbit, color, atmosphere, mesh (`mesh`) and clouds (`cloudMesh`).\n"
+ ],
+ [
+  "- `content/sectors/<slug>-s<编号>.json` — 区块定义：本地化名、所属星球、`fileName`、难度、`captureWave` 和规则（波次/沙盒/进攻/敌方核心填满/无限资源）。\n",
+  "- `content/sectors/<slug>-s<number>.json` — Sector definition: locale, planet, `fileName`, difficulty, `captureWave` and rules (waves/sandbox/offensive/enemy core fill/infinite resources).\n"
+ ],
+ [
+  "- `maps/*.msav` — 区块地图文件，`fileName` 与这里的文件名对应。\n",
+  "- `maps/*.msav` — sector map file, `fileName` corresponds to the file name here.\n"
+ ],
+ [
+  "- `mod.hjson` — 模组信息（名称、版本、最低游戏版本）。\n",
+  "- `mod.hjson` — Mod information (name, version, minimum game version).\n"
+ ],
+ [
+  "- `textures/surface.png` — 星球绘制地表（等距圆柱投影，第 0 行是北纬）。\n\n",
+  "- `textures/surface.png` — Planet rendering surface (equirectangular projection, line 0 is north latitude).\n\n"
+ ],
+ [
+  "- 区块规则：改 `content/sectors/<slug>-s*.json` 的 `difficulty`（0 自动 / 1 低度 / 3 中度 / 6 高度 / 9 极高 / 10 毁灭 / 13 不合理）、`captureWave`（0 = 进攻/敌方基地）和 `rules`。\n",
+  "- sector rules: changed `content/sectors/<slug>-s*.json`'s `difficulty` (0 auto / 1 low / 3 medium / 6 high / 9 very high / 10 destruction / 13 unreasonable), `captureWave` (0 = attack/enemy base) and `rules`.\n"
+ ],
+ [
+  "- 发射限制：当前为",
+  "- Launch limit: currently"
+ ],
+ [
+  "- 地图：在游戏地图编辑器里打开/替换 `maps/` 里的 `.msav`；文件名不要变。\n",
+  "- Map: Open/replace `.msav` in `maps/` in the game map editor; do not change the file name.\n"
+ ],
+ [
+  "- 星球外观：改 `content/planets/planet.json` 的 `radius`、`orbitRadius`、`sectorSize`、颜色、`mesh`、`cloudMesh`。\n",
+  "- Planet appearance: Change `radius`, `orbitRadius`, `sectorSize`, color, `mesh`, `cloudMesh` of `content/planets/planet.json`.\n"
+ ],
+ [
+  "- 星球建筑规模渲染：当前为",
+  "- Planet block scale rendering: currently"
+ ],
+ [
+  "- 本文件夹的 `content/planets/planet.json` 用原版 `NoiseMesh` 近似星球颜色；要保留 DSH 的绘制外观请使用 DSH 单文件导出，或参考 `textures/surface.png` 自己实现网格。\n",
+  "- The `content/planets/planet.json` in this folder uses the original `NoiseMesh` to approximate the planet color; to retain the drawing appearance of DSH, please use DSH single file export, or refer to `textures/surface.png` to implement the mesh yourself.\n"
+ ],
+ [
+  "- 纹理：`textures/surface.png` 可用于你自己的自定义网格/贴图模组；本次 JSON 里的 `mesh` 用原版 `NoiseMesh` 近似星球颜色，不会直接使用这张 PNG。\n\n",
+  "- Texture: `textures/surface.png` can be used for your own custom mesh/texture mod; the `mesh` in this JSON uses the original `NoiseMesh` to approximate the planet color, and this PNG will not be used directly.\n\n"
+ ],
+ [
+  "- 这里的星球/区块 JSON 是 Mindustry 原版内容 JSON：可直接被游戏加载，也方便你复制到自己的模组里改。\n",
+  "- The planet/sector JSON here is Mindustry’s original content JSON: it can be loaded directly by the game, and it is also convenient for you to copy and modify it in your own mod.\n"
+ ],
+ [
+  "1. 把整个文件夹压缩成 `.zip`（也可以直接把文件夹放进 `saves/mods/`）。\n",
+  "1. Compress the entire folder into `.zip` (you can also put the folder directly into `saves/mods/`).\n"
+ ],
+ [
+  "2. 启动游戏，在「模组」中启用它。\n",
+  "2. Start the game and enable it in \"Mods\".\n"
+ ],
+ [
+  "3. 星球列表里会出现「",
+  "3. \""
+ ],
+ [
+  "AI控制器",
+  "AI controller"
+ ],
+ [
+  "Android 无 root 时无法访问应用数据目录。这里会把整个 MOD 文件夹打包成 ZIP 存到你选择的位置，解压后就是完整文件夹。",
+  "The application data directory cannot be accessed without root on Android. Here the entire MOD folder will be packaged into a ZIP and saved to the location of your choice. After decompression, it will be the complete folder."
+ ],
+ [
+  "DSH 单文件（.json，含区块规则与地图）",
+  "DSH single file (.json, including sector rules and maps)"
+ ],
+ [
+  "EMP 子弹",
+  "EMP bullet"
+ ],
+ [
+  "MOD 文件夹（JSON + maps + 纹理）",
+  "MOD folder (JSON + maps + textures)"
+ ],
+ [
+  "MOD 星球",
+  "Mod planets"
+ ],
+ [
+  "MOD 添加",
+  "MOD-added"
+ ],
+ [
+  "MOD 科技",
+  "MOD tech"
+ ],
+ [
+  "X偏移",
+  "X offset"
+ ],
+ [
+  "X随机",
+  "Xrandom"
+ ],
+ [
+  "Y偏移",
+  "Y offset"
+ ],
+ [
+  "ZIP 已保存到你选择的位置：",
+  "ZIP saved to the location of your choice:"
+ ],
+ [
+  "[accent]云层即时预览",
+  "[accent]Cloud layer instant preview"
+ ],
+ [
+  "[scarlet]⚠ 此处科技与其他星球同步，谨慎清理！\n",
+  "[scarlet]⚠ The technology here is synchronized with other planets, please clean up carefully!\n"
+ ],
+ [
+  "★ 出生区块",
+  "★ Starting sector"
+ ],
+ [
+  "。DSH 在星球网格中按区块队伍建筑/单位规模渲染队伍色光斑，白天也可见、夜半球更亮；原版 JSON 的 `NoiseMesh` 没有 emissive 通道，如果要在自己的模组里保留它，请使用 DSH 单文件导出或自行实现网格。\n",
+  ". DSH renders team color spots in the planet grid according to the sector team block/unit scale, which is also visible during the day and is brighter in the night hemisphere; the original JSON's `NoiseMesh` does not have an emissive channel. If you want to retain it in your own mod, please use DSH single file export or implement the grid yourself.\n"
+ ],
+ [
+  "。DSH 按原版逻辑限制非主线区块的发射（次代/终代核心、目标需相邻已占领基地；行星际加速器可绕过）；原版 JSON 的 SectorPreset 没有对应限制逻辑，需要请使用 DSH 单文件导出。\n\n",
+  ". DSH restricts the launch of non-mainline sectors according to the original logic (next generation/final generation core, the target must be adjacent to the occupied base; interplanetary accelerator can be bypassed); the original JSON SectorPreset does not have corresponding restriction logic, so please use DSH single file export.\n\n"
+ ],
+ [
+  "「全部属性」中可编辑该类其余所有 public 字段，包括 MOD 新增字段。",
+  "All other public fields of this class can be edited in \"All Properties\", including MOD's new fields."
+ ],
+ [
+  "「敌方核心填满」会持续给敌方核心补充物品；「无限资源」让玩家建造不消耗资源。",
+  "\"Enemy Core Fill\" will continue to replenish the enemy core with items; \"Unlimited Resources\" allows players to build without consuming resources."
+ ],
+ [
+  "「编辑子弹」中可调节伤害、溅射、状态、分裂、穿透、命中与特效等全部子弹字段。修改现有弹药时会自动复制子弹，不会影响其他炮塔。",
+  "In \"Edit Bullet\", all bullet fields such as damage, splash, status, split, penetration, hit and special effects can be adjusted. Bullets are automatically copied when modifying existing ammo and will not affect other turrets."
+ ],
+ [
+  "」吗？\n其中的自定义建筑会移到「功能」分类。",
+  "\"?\"\nThe custom blocks will be moved to the \"Function\" category."
+ ],
+ [
+  "」吗？\n已放置在存档中的该内容会变为隐藏，重启游戏后彻底移除。",
+  "\"?\"\nThe content that has been placed in the archive will become hidden and will be completely removed after restarting the game."
+ ],
+ [
+  "」，区块和地图已按导出时的绑定关系接好。\n\n",
+  "”, the sector and map have been connected according to the binding relationship when exported.\n\n"
+ ],
+ [
+  "一键加入整个星球科技树：",
+  "Join the entire planet’s technology tree with one click:"
+ ],
+ [
+  "一键解锁本星球",
+  "Unlock this planet with one click"
+ ],
+ [
+  "一颗可自由编辑区块的星球。区块需要在星图工坊中手动添加。",
+  "A planet with freely editable sectors. sectors need to be added manually in the Star Map Workshop."
+ ],
+ [
+  "上一级",
+  "Previous level"
+ ],
+ [
+  "上限 100 格",
+  "Maximum 100 cells"
+ ],
+ [
+  "上限 射程×1.2",
+  "Upper limit range×1.2"
+ ],
+ [
+  "下层通过",
+  "lower pass"
+ ],
+ [
+  "下方矿物",
+  "minerals below"
+ ],
+ [
+  "不合理",
+  "unreasonable"
+ ],
+ [
+  "不透明度",
+  "opacity"
+ ],
+ [
+  "不透明度倍率",
+  "opacity multiplier"
+ ],
+ [
+  "与方块反应",
+  "React with blocks"
+ ],
+ [
+  "个自定义兵种",
+  "Customized units"
+ ],
+ [
+  "个自定义建筑",
+  "custom block"
+ ],
+ [
+  "中度",
+  "Moderate"
+ ],
+ [
+  "中文（自动翻译英文）",
+  "Chinese (automatically translated into English)"
+ ],
+ [
+  "主要产出",
+  "Main output"
+ ],
+ [
+  "主贴图",
+  "Main texture"
+ ],
+ [
+  "主页",
+  "Home page"
+ ],
+ [
+  "书",
+  "Book"
+ ],
+ [
+  "云层",
+  "Clouds"
+ ],
+ [
+  "云层浓度",
+  "cloud concentration"
+ ],
+ [
+  "交替偏移",
+  "alternating offset"
+ ],
+ [
+  "产出液体",
+  "Produce liquid"
+ ],
+ [
+  "产出物品",
+  "Produce items"
+ ],
+ [
+  "亮度",
+  "brightness"
+ ],
+ [
+  "仍然绑定",
+  "still bound"
+ ],
+ [
+  "从地图列表选择一张地图绑定到此区块。",
+  "Select a map from the map list to bind to this sector."
+ ],
+ [
+  "以下修改会立即作用于当前对局；重新进入对局后恢复该对局的原始规则。",
+  "The following modifications will take effect immediately on the current game; the original rules of the game will be restored after re-entering the game."
+ ],
+ [
+  "以下列出该内容及其父类的全部 public 可编辑字段（包括其他 MOD 新增字段）。点击/输入即可实时修改。",
+  "The following lists all public editable fields of this content and its parent class (including other MOD-new fields). Click/enter to modify in real time."
+ ],
+ [
+  "伤害",
+  "harm"
+ ],
+ [
+  "伤害倍率",
+  "damage multiplier"
+ ],
+ [
+  "低优先级",
+  "low priority"
+ ],
+ [
+  "低度",
+  "low degree"
+ ],
+ [
+  "低空",
+  "low altitude"
+ ],
+ [
+  "作用范围：主菜单、设置、自定义工坊、原版界面、已安装 MOD 的文本、方块 / 物品 / 兵种等名称，以及当前屏幕中由程序拼接出的标签。切换立即生效，不需要重启。技术属性页中的字段 ID 仍会保留英文，方便与模组数据对照。",
+  "Scope of effect: main menu, settings, custom workshop, original interface, text of installed MODs, names of blocks/items/units, etc., as well as labels spliced ​​by the program in the current screen. The switch takes effect immediately and does not require a reboot. The field ID in the technical property page will still remain in English to facilitate comparison with mod data."
+ ],
+ [
+  "使用兵种武器子弹",
+  "Use unit weapon bullets"
+ ],
+ [
+  "使用建筑自身子弹",
+  "Use the block's own bullets"
+ ],
+ [
+  "使用建筑自身弹药",
+  "Use the block's own ammo"
+ ],
+ [
+  "侧边绘制",
+  "Side drawing"
+ ],
+ [
+  "侧面贴图",
+  "Side texture"
+ ],
+ [
+  "保存",
+  "Save"
+ ],
+ [
+  "保存到应用目录",
+  "Save to application directory"
+ ],
+ [
+  "保存失败：",
+  "Save failed:"
+ ],
+ [
+  "保存科技",
+  "save technology"
+ ],
+ [
+  "保存配置",
+  "Save config"
+ ],
+ [
+  "保持速度",
+  "maintain speed"
+ ],
+ [
+  "偏移",
+  "offset"
+ ],
+ [
+  "偏转概率",
+  "Deflection probability"
+ ],
+ [
+  "允许拆除环境",
+  "Allow demolition of the environment"
+ ],
+ [
+  "允许蓝图",
+  "Allow blueprint"
+ ],
+ [
+  "允许载荷",
+  "allowable load"
+ ],
+ [
+  "允许配置",
+  "Allow configuration"
+ ],
+ [
+  "光效",
+  "Light effect"
+ ],
+ [
+  "光照",
+  "illumination"
+ ],
+ [
+  "光照半径",
+  "Illumination radius"
+ ],
+ [
+  "光照颜色",
+  "Light color"
+ ],
+ [
+  "全部可编辑属性",
+  "All editable properties"
+ ],
+ [
+  "全部子弹属性",
+  "All bullet attributes"
+ ],
+ [
+  "全部属性",
+  "All properties"
+ ],
+ [
+  "全部科技",
+  "All technologies"
+ ],
+ [
+  "共 ",
+  "common "
+ ],
+ [
+  "关系：底座固定；炮管随炮塔朝向旋转；炮管部件按后坐力槽轮流后坐（多管炮塔与原版一致）；装饰部件按预热 / 开火进度变化；液体 / 顶层 / 热区 / 轮廓贴图按模板规则绘制；额外贴图按列表顺序叠加在最上层。点击每个贴图的「设置」可单独展开位置与动画；自定义贴图目标选「炮管」并填写后坐力槽（0、1…）即可加入对应炮管的轮流后坐。导入的 PNG 保存在模组配置目录的 workshop-textures 中，导出 MOD 时可一并携带。",
+  "Relationship: The base is fixed; the barrel rotates with the direction of the turret; the barrel parts recoil in turn according to the recoil groove (the multi-barreled turret is consistent with the original version); the decorative parts change according to the warm-up/firing progress; the liquid/top layer/hot zone/contour textures are drawn according to the template rules; additional textures are superimposed on the top layer in the order of the list. Click the \"Settings\" of each texture to expand the position and animation independently; select \"Barrel\" as the custom texture target and fill in the recoil slot (0, 1...) to add the rotational recoil of the corresponding gun barrel. The imported PNG is saved in workshop-textures in the mod configuration directory and can be carried with it when exporting the MOD."
+ ],
+ [
+  "关闭",
+  "Close"
+ ],
+ [
+  "关闭则默认已解锁",
+  "If closed, it is unlocked by default."
+ ],
+ [
+  "兵种",
+  "Units"
+ ],
+ [
+  "兵种生产计划 (plans)",
+  "Unit production plans"
+ ],
+ [
+  "其他自定义",
+  "Other content"
+ ],
+ [
+  "其他自定义类别选择",
+  "Other custom categories"
+ ],
+ [
+  "其它类型当前只替换主贴图。",
+  "Other types currently replace only the main texture."
+ ],
+ [
+  "内云层",
+  "Inner clouds"
+ ],
+ [
+  "内云层颜色",
+  "inner cloud color"
+ ],
+ [
+  "内半径",
+  "inner radius"
+ ],
+ [
+  "写入当前地图",
+  "Write to current map"
+ ],
+ [
+  "冷却后数值提升",
+  "Increased value after cooling"
+ ],
+ [
+  "冷却时间",
+  "Cooldown"
+ ],
+ [
+  "冷却液",
+  "coolant"
+ ],
+ [
+  "冷却液倍率",
+  "coolant ratio"
+ ],
+ [
+  "冷却液需求",
+  "coolant requirements"
+ ],
+ [
+  "冷却特效",
+  "Cooling effect"
+ ],
+ [
+  "冷却绘制",
+  "cool draw"
+ ],
+ [
+  "出生区块已设为 #",
+  "Starting sector has been set to #"
+ ],
+ [
+  "击退",
+  "repel"
+ ],
+ [
+  "分类",
+  "Category"
+ ],
+ [
+  "分类常用属性",
+  "Common properties"
+ ],
+ [
+  "分类（枚举名）",
+  "Category (enum name)"
+ ],
+ [
+  "分裂偏移",
+  "Split offset"
+ ],
+ [
+  "分裂偏移随机",
+  "split offset random"
+ ],
+ [
+  "分裂子弹",
+  "split bullet"
+ ],
+ [
+  "分裂寿命上限",
+  "Split life limit"
+ ],
+ [
+  "分裂寿命下限",
+  "Lower limit of split life"
+ ],
+ [
+  "分裂延迟",
+  "split delay"
+ ],
+ [
+  "分裂散布",
+  "Split and spread"
+ ],
+ [
+  "分裂数量",
+  "number of divisions"
+ ],
+ [
+  "分裂穿透",
+  "split penetration"
+ ],
+ [
+  "分裂穿透上限",
+  "Split penetration upper limit"
+ ],
+ [
+  "分裂角度",
+  "split angle"
+ ],
+ [
+  "分裂速度上限",
+  "Split speed limit"
+ ],
+ [
+  "分裂速度下限",
+  "Split speed lower limit"
+ ],
+ [
+  "分裂随机散布",
+  "split random spread"
+ ],
+ [
+  "切换伤害",
+  "switch damage"
+ ],
+ [
+  "切换母星",
+  "Switch home planet"
+ ],
+ [
+  "列表",
+  "list"
+ ],
+ [
+  "创建失败",
+  "Creation failed"
+ ],
+ [
+  "创建星球",
+  "Create planet"
+ ],
+ [
+  "创建星球失败",
+  "Failed to create planet"
+ ],
+ [
+  "创建星球失败。",
+  "Failed to create planet."
+ ],
+ [
+  "创建星球失败：",
+  "Failed to create planet:"
+ ],
+ [
+  "删除",
+  "Delete"
+ ],
+ [
+  "删除建造分类",
+  "Delete build category"
+ ],
+ [
+  "删除当前星球",
+  "Delete current planet"
+ ],
+ [
+  "删除类别",
+  "Delete category"
+ ],
+ [
+  "删除自定义内容",
+  "Delete custom content"
+ ],
+ [
+  "删除该项",
+  "Delete this item"
+ ],
+ [
+  "制作时间",
+  "Production time"
+ ],
+ [
+  "制作时间：",
+  "Build time: "
+ ],
+ [
+  "制作特效",
+  "Create special effects"
+ ],
+ [
+  "制作需要资源",
+  "Production requires resources"
+ ],
+ [
+  "前往",
+  "Go to"
+ ],
+ [
+  "前部长度",
+  "front length"
+ ],
+ [
+  "前部颜色",
+  "front color"
+ ],
+ [
+  "功能",
+  "Function"
+ ],
+ [
+  "功能组",
+  "functional group"
+ ],
+ [
+  "加入科技树",
+  "Add to tech tree"
+ ],
+ [
+  "加速倍率",
+  "Acceleration rate"
+ ],
+ [
+  "加速度",
+  "acceleration"
+ ],
+ [
+  "动态",
+  "dynamic"
+ ],
+ [
+  "动画速度（帧/秒）",
+  "Animation speed (frames/second)"
+ ],
+ [
+  "区块 ",
+  "Sector "
+ ],
+ [
+  "区块 #",
+  "Sector #"
+ ],
+ [
+  "区块名称",
+  "Sector name"
+ ],
+ [
+  "区块地图必须是正方形（当前为 ",
+  "Chunkmap must be square (currently "
+ ],
+ [
+  "区块规则",
+  "Sector rules"
+ ],
+ [
+  "区块规则设置",
+  "Sector rule settings"
+ ],
+ [
+  "区域绘制",
+  "area drawing"
+ ],
+ [
+  "单位上限",
+  "unit cap"
+ ],
+ [
+  "单位伤害倍率",
+  "unit damage multiplier"
+ ],
+ [
+  "单位建造速度",
+  "Unit construction speed"
+ ],
+ [
+  "单位成本倍率",
+  "unit cost multiple"
+ ],
+ [
+  "单位生命倍率",
+  "Unit life multiplier"
+ ],
+ [
+  "占用单位上限",
+  "Maximum occupied units"
+ ],
+ [
+  "卫星",
+  "Satellite"
+ ],
+ [
+  "压力",
+  "pressure"
+ ],
+ [
+  "压缩整个文件夹或复制到 saves/mods/ 即可加载。",
+  "Zip the entire folder or copy to saves/mods/ to load."
+ ],
+ [
+  "原版",
+  "Vanilla"
+ ],
+ [
+  "原版 / MOD 已有的类别不可删除。",
+  "Vanilla / mod categories cannot be deleted."
+ ],
+ [
+  "原版与 MOD 兵种：属性、武器、子弹与外观",
+  "Vanilla and mod units: stats, weapons, bullets and visuals"
+ ],
+ [
+  "原版内容",
+  "Vanilla / Mod content"
+ ],
+ [
+  "原版内容 · ",
+  "Vanilla / Mod content · "
+ ],
+ [
+  "原版内容 · 兵种",
+  "Vanilla / Mod content · Units"
+ ],
+ [
+  "原版星球",
+  "Vanilla planets"
+ ],
+ [
+  "原版星球、MOD 星球和自定义星球分开显示；点击星球后进入科技树编辑界面。",
+  "Vanilla, mod and custom planets are grouped below; click a planet to open the tech tree editor."
+ ],
+ [
+  "反应",
+  "reaction"
+ ],
+ [
+  "反应堆爆炸",
+  "Reactor explosion"
+ ],
+ [
+  "发光区域",
+  "Luminous area"
+ ],
+ [
+  "发射限制",
+  "emission restrictions"
+ ],
+ [
+  "发电量",
+  "Power generation"
+ ],
+ [
+  "取消",
+  "Cancel"
+ ],
+ [
+  "受击闪光",
+  "Flash on impact"
+ ],
+ [
+  "变体数",
+  "number of variants"
+ ],
+ [
+  "只有自定义建筑和兵种可以打开模拟运行",
+  "Only custom blocks and units can be simulated"
+ ],
+ [
+  "只有自定义建筑和兵种可以模拟运行。",
+  "Only custom blocks and units can be simulated."
+ ],
+ [
+  "只有自定义建筑和兵种支持模拟。",
+  "Only custom blocks and units can be simulated."
+ ],
+ [
+  "可击中",
+  "Hittable"
+ ],
+ [
+  "可加速",
+  "Can be accelerated"
+ ],
+ [
+  "可反射",
+  "Reflective"
+ ],
+ [
+  "可吸收",
+  "absorbable"
+ ],
+ [
+  "可命令",
+  "commandable"
+ ],
+ [
+  "可存物品",
+  "Stores items"
+ ],
+ [
+  "可建造",
+  "Buildable"
+ ],
+ [
+  "可摧毁",
+  "Destructible"
+ ],
+ [
+  "可旋转",
+  "Rotatable"
+ ],
+ [
+  "可焚烧",
+  "Can be burned"
+ ],
+ [
+  "可燃性",
+  "Flammability"
+ ],
+ [
+  "可破坏",
+  "Destructible"
+ ],
+ [
+  "可被击中",
+  "Can be hit"
+ ],
+ [
+  "可被瞄准",
+  "can be targeted"
+ ],
+ [
+  "可见性",
+  "Visibility"
+ ],
+ [
+  "可设置为绕恒星的行星，或绕其他星球的卫星；轨道半径 -1 表示自动",
+  "Can be set to a planet orbiting a star, or a satellite orbiting another planet; orbit radius -1 means automatic"
+ ],
+ [
+  "可配置",
+  "Configurable"
+ ],
+ [
+  "合成绘制",
+  "Composite rendering"
+ ],
+ [
+  "同组：",
+  "In the same group:"
+ ],
+ [
+  "后坐力",
+  "Recoil"
+ ],
+ [
+  "后坐力度",
+  "Recoil power"
+ ],
+ [
+  "后坐力槽数（多炮管）",
+  "Recoil slots (multi-barrel)"
+ ],
+ [
+  "后坐力槽（-1 跟随整体）",
+  "Recoil slot (-1 follows the whole)"
+ ],
+ [
+  "后坐时间",
+  "Recoil time"
+ ],
+ [
+  "后坐时间（-1 跟随装填）",
+  "Recoil time (-1 follows reload)"
+ ],
+ [
+  "后坐次数",
+  "Number of recoils"
+ ],
+ [
+  "后部长度",
+  "posterior length"
+ ],
+ [
+  "后部颜色",
+  "rear color"
+ ],
+ [
+  "启用波次",
+  "Enable waves"
+ ],
+ [
+  "吸收分裂",
+  "absorb split"
+ ],
+ [
+  "吸收时分裂",
+  "Split upon absorption"
+ ],
+ [
+  "吸收激光",
+  "absorb laser"
+ ],
+ [
+  "吸收特效",
+  "absorb special effects"
+ ],
+ [
+  "吸血子弹",
+  "vampire bullet"
+ ],
+ [
+  "命中分裂",
+  "hit split"
+ ],
+ [
+  "命中尺寸",
+  "hit size"
+ ],
+ [
+  "命中特效",
+  "Hit effects"
+ ],
+ [
+  "命中音效",
+  "hit sound effect"
+ ],
+ [
+  "命中音调",
+  "hit pitch"
+ ],
+ [
+  "命中音调范围",
+  "hit pitch range"
+ ],
+ [
+  "命中音量",
+  "hit volume"
+ ],
+ [
+  "命中颜色",
+  "hit color"
+ ],
+ [
+  "命令",
+  "Order"
+ ],
+ [
+  "命令位置",
+  "command position"
+ ],
+ [
+  "图像",
+  "image"
+ ],
+ [
+  "图层",
+  "Layers"
+ ],
+ [
+  "图标颜色",
+  "icon color"
+ ],
+ [
+  "图片读取失败：",
+  "Image reading failed:"
+ ],
+ [
+  "在单位上层",
+  "On the upper floor of the unit"
+ ],
+ [
+  "在子弹下层",
+  "under the bullet"
+ ],
+ [
+  "地图",
+  "Maps"
+ ],
+ [
+  "地图保存失败。",
+  "Map saving failed."
+ ],
+ [
+  "地图前置需求",
+  "Map prerequisite"
+ ],
+ [
+  "地图应为正方形，并包含默认队伍的核心。",
+  "The map should be square and contain the core of the default team."
+ ],
+ [
+  "地图操作",
+  "Map operations"
+ ],
+ [
+  "地图编辑器 → 星球自定义。",
+  "Map Editor → Planet Customization."
+ ],
+ [
+  "地图颜色",
+  "map color"
+ ],
+ [
+  "地图：",
+  "map:"
+ ],
+ [
+  "地表",
+  "Surface"
+ ],
+ [
+  "地表绘制",
+  "Surface painting"
+ ],
+ [
+  "培养器绘制",
+  "Incubator drawing"
+ ],
+ [
+  "基本属性",
+  "General"
+ ],
+ [
+  "基础子弹",
+  "Basic bullets"
+ ],
+ [
+  "基础数值",
+  "Basic stats"
+ ],
+ [
+  "基础旋转",
+  "Basic rotation"
+ ],
+ [
+  "基础爆炸性",
+  "Basic explosiveness"
+ ],
+ [
+  "复制",
+  "Copy"
+ ],
+ [
+  "复制地形、外貌、大小、区块布局和科技；名称固定为「原名*」",
+  "Copies the terrain, appearance, size, sector layout and technology; the name is fixed to \"Original Name*\""
+ ],
+ [
+  "复制星球",
+  "Copy planet"
+ ],
+ [
+  "复制星球失败",
+  "Failed to copy planet"
+ ],
+ [
+  "复制路径",
+  "copy path"
+ ],
+ [
+  "复制配置",
+  "Copy configuration"
+ ],
+ [
+  "外云层",
+  "Outer clouds"
+ ],
+ [
+  "外云层颜色",
+  "outer cloud color"
+ ],
+ [
+  "外半径",
+  "outer radius"
+ ],
+ [
+  "外半径（光晕厚度）",
+  "Outer radius (halo thickness)"
+ ],
+ [
+  "外观",
+  "Appearance"
+ ],
+ [
+  "外观已应用并保存",
+  "Appearance applied and saved"
+ ],
+ [
+  "多图层绘制",
+  "Multi-layer drawing"
+ ],
+ [
+  "大气层",
+  "Atmosphere"
+ ],
+ [
+  "大气层颜色",
+  "Atmosphere color"
+ ],
+ [
+  "大气层颜色在「地表绘制 → 云层」里调整。",
+  "The color of the atmosphere is adjusted in \"Surface Drawing → Clouds\"."
+ ],
+ [
+  "天气",
+  "Weather"
+ ],
+ [
+  "天气属性",
+  "weather attributes"
+ ],
+ [
+  "太空地形\n无生成\n无核心\n50×50",
+  "space terrain\nNo generation\nNo core\n50×50"
+ ],
+ [
+  "始终射击",
+  "Always shooting"
+ ],
+ [
+  "始终持续",
+  "always lasts"
+ ],
+ [
+  "始终解锁",
+  "always unlocked"
+ ],
+ [
+  "威胁：",
+  "threaten:"
+ ],
+ [
+  "子弹",
+  "bullet"
+ ],
+ [
+  "子弹类型：",
+  "Bullet type:"
+ ],
+ [
+  "实体",
+  "Solid"
+ ],
+ [
+  "宽度",
+  "width"
+ ],
+ [
+  "导入原版",
+  "Import from vanilla"
+ ],
+ [
+  "导入图片",
+  "Import pictures"
+ ],
+ [
+  "导入地表图片（铺满）",
+  "Import surface images (covered)"
+ ],
+ [
+  "导入失败",
+  "Import failed"
+ ],
+ [
+  "导入失败：",
+  "Import failed:"
+ ],
+ [
+  "导入星球",
+  "Import planet"
+ ],
+ [
+  "导入替换贴图…",
+  "Import replacement texture…"
+ ],
+ [
+  "导入自定义星球",
+  "Import custom planet"
+ ],
+ [
+  "导入贴图…",
+  "Import texture…"
+ ],
+ [
+  "导入贴图失败：",
+  "Failed to import texture:"
+ ],
+ [
+  "导出 MOD 文件夹",
+  "Export MOD folder"
+ ],
+ [
+  "导出位置：导出时选择；默认 `saves/exports/",
+  "Export location: selected when exporting; default `saves/exports/"
+ ],
+ [
+  "导出失败",
+  "Export failed"
+ ],
+ [
+  "导出失败：",
+  "Export failed:"
+ ],
+ [
+  "导出失败：无法读取星球数据。",
+  "Export failed: Unable to read planet data."
+ ],
+ [
+  "导出星球",
+  "Export planet"
+ ],
+ [
+  "导弹",
+  "missile"
+ ],
+ [
+  "寿命",
+  "life"
+ ],
+ [
+  "寿命随机",
+  "Lifetime random"
+ ],
+ [
+  "射出子弹",
+  "shoot bullet"
+ ],
+ [
+  "射击特效",
+  "Shooting special effects"
+ ],
+ [
+  "射击角度",
+  "Shoot cone"
+ ],
+ [
+  "射击间隔",
+  "shooting interval"
+ ],
+ [
+  "射击音效",
+  "Shooting sound effects"
+ ],
+ [
+  "射击音量",
+  "shooting volume"
+ ],
+ [
+  "射程加成",
+  "Range bonus"
+ ],
+ [
+  "将在所选文件夹内创建 <星球id>-mod 文件夹。",
+  "The <planetid>-mod folder will be created within the selected folder."
+ ],
+ [
+  "将用「生成颜色 1 / 2」重新生成整张地表，覆盖当前绘制图。确定继续？",
+  "The entire land surface will be regenerated with \"Generate Color 1 / 2\", covering the current drawing. Are you sure to continue?"
+ ],
+ [
+  "尚未添加",
+  "Not added"
+ ],
+ [
+  "尚未添加研究资源",
+  "No research resources"
+ ],
+ [
+  "尚未添加自定义建造分类。可在「自定义建筑类别选择」页面底部添加。",
+  "No custom build categories yet. Add one at the bottom of the Custom building categories page."
+ ],
+ [
+  "尺寸",
+  "Size"
+ ],
+ [
+  "尺寸（放置后需重启）",
+  "Size (restart after placement)"
+ ],
+ [
+  "尺寸：",
+  "size:"
+ ],
+ [
+  "屏幕震动",
+  "Screen shake"
+ ],
+ [
+  "山峰",
+  "Mountains"
+ ],
+ [
+  "山峰密度",
+  "Mountain density"
+ ],
+ [
+  "山峰高度（0 = 平地）",
+  "Peak height (0 = flat ground)"
+ ],
+ [
+  "工作特效",
+  "working special effects"
+ ],
+ [
+  "工作特效概率",
+  "Probability of job effects"
+ ],
+ [
+  "工厂",
+  "Factories"
+ ],
+ [
+  "已保存自定义内容",
+  "Customization saved"
+ ],
+ [
+  "已保存，但立即生效失败（重启游戏后生效）：",
+  "Saved, but failed to take effect immediately (will take effect after restarting the game):"
+ ],
+ [
+  "已创建：",
+  "Created:"
+ ],
+ [
+  "已删除星球",
+  "Planet deleted"
+ ],
+ [
+  "已复制星球：",
+  "Copied planet:"
+ ],
+ [
+  "已导入星球：",
+  "Imported planet:"
+ ],
+ [
+  "已导出 MOD ZIP",
+  "Exported MOD ZIP"
+ ],
+ [
+  "已导出 MOD 文件夹",
+  "Exported MOD folder"
+ ],
+ [
+  "已导出星球：",
+  "Exported planets:"
+ ],
+ [
+  "已忽略 ",
+  "Ignored "
+ ],
+ [
+  "已有存档，重新绑定前请备份。",
+  "There is an archive, please back it up before rebinding."
+ ],
+ [
+  "已添加",
+  "Added"
+ ],
+ [
+  "已添加星球：",
+  "Planet added:"
+ ],
+ [
+  "已生成可编辑的 JSON 模组文件夹：",
+  "An editable JSON mod folder has been generated:"
+ ],
+ [
+  "已移除自定义外观",
+  "Custom appearance removed"
+ ],
+ [
+  "已解锁本星球科技树 ",
+  "The technology tree of this planet has been unlocked "
+ ],
+ [
+  "已解除区块 ",
+  "Unblocked "
+ ],
+ [
+  "已重置解锁记录，可以重新研究。",
+  "The unlock record has been reset and can be researched again."
+ ],
+ [
+  "帧数",
+  "Frames"
+ ],
+ [
+  "帧数（横向 / 网格）",
+  "Frames (landscape/grid)"
+ ],
+ [
+  "帧时间",
+  "frame time"
+ ],
+ [
+  "常用开关",
+  "Toggles"
+ ],
+ [
+  "应用并保存外观",
+  "Apply and save the appearance"
+ ],
+ [
+  "应用特效",
+  "Apply special effects"
+ ],
+ [
+  "底座帧数 / 动画参数在导入自定义底座贴图后生效。",
+  "Base frame count / animation options apply after importing a custom base texture."
+ ],
+ [
+  "底座缩放",
+  "base scaling"
+ ],
+ [
+  "底座贴图",
+  "Base texture"
+ ],
+ [
+  "建筑",
+  "Blocks"
+ ],
+ [
+  "建筑伤害倍率",
+  "Block damage multiplier"
+ ],
+ [
+  "建筑生命倍率",
+  "Block health multiplier"
+ ],
+ [
+  "建造分类",
+  "Build category"
+ ],
+ [
+  "建造成本",
+  "Build cost"
+ ],
+ [
+  "建造时间",
+  "Build time"
+ ],
+ [
+  "建造栏图标",
+  "Build-bar icon"
+ ],
+ [
+  "建造花费倍率",
+  "Construction cost multiplier"
+ ],
+ [
+  "建造范围",
+  "Construction scope"
+ ],
+ [
+  "建造速度",
+  "construction speed"
+ ],
+ [
+  "建造速度倍率",
+  "Construction speed multiplier"
+ ],
+ [
+  "建造音效",
+  "Build sound effects"
+ ],
+ [
+  "建造音量",
+  "build volume"
+ ],
+ [
+  "开启",
+  "turn on"
+ ],
+ [
+  "开启后，星球表面按区块内队伍建筑/单位规模渲染队伍色光斑；白天也可见，夜半球更亮。",
+  "When turned on, the planet's surface will render team-colored spots according to the scale of team blocks/units in the sector; they are also visible during the day, and the night hemisphere is brighter."
+ ],
+ [
+  "开启后，非主线科技树区块需要次代/终代核心且目标与已占领基地相邻才能直接发射；行星际加速器可绕过限制。\n本模组的绑定区块不在科技树中，会按非主线区块处理；未绑定的空白区块仍不开放。",
+  "After being turned on, non-mainline technology tree sectors require next-generation/final-generation cores and the target is adjacent to the occupied base before they can be directly launched; interplanetary accelerators can bypass restrictions.\nThe bound sectors of this mod are not in the technology tree and will be treated as non-mainline sectors; unbound blank sectors are still not open."
+ ],
+ [
+  "开启：在战役中获得该物品后，解锁这个科技树科技和战役数据库；关闭：默认已解锁。",
+  "On: obtaining this item in campaign unlocks this tech tree entry and the campaign database; Off: unlocked by default."
+ ],
+ [
+  "开火 / 待机模拟",
+  "Fire/standby simulation"
+ ],
+ [
+  "开火同步动画",
+  "Fire sync animation"
+ ],
+ [
+  "开火震动",
+  "Shake"
+ ],
+ [
+  "开火（关闭为待机）",
+  "Fire on (off to standby)"
+ ],
+ [
+  "弹药",
+  "ammo"
+ ],
+ [
+  "弹药 / 兵种",
+  "Ammo / Units"
+ ],
+ [
+  "弹药专属部件",
+  "Ammo specific parts"
+ ],
+ [
+  "弹药使用特效",
+  "Ammo usage effects"
+ ],
+ [
+  "弹药倍率",
+  "Ammo multiplier"
+ ],
+ [
+  "弹药列表（物品/液体 -> 子弹）",
+  "Ammo list (items/liquids -> bullets)"
+ ],
+ [
+  "弹药装饰贴图",
+  "Ammo decorative texture"
+ ],
+ [
+  "弹药：",
+  "ammo:"
+ ],
+ [
+  "当前区块没有敌方核心，无法选择进攻模式",
+  "There is no enemy core in the current sector and the attack mode cannot be selected."
+ ],
+ [
+  "当前区块没有敌方队伍的核心，进攻模式不可用。",
+  "There is no core of the enemy team in the current sector, and offensive mode is not available."
+ ],
+ [
+  "当前核心：",
+  "Current core:"
+ ],
+ [
+  "当前没有分裂子弹",
+  "There are currently no split bullets"
+ ],
+ [
+  "当前没有子弹对象。",
+  "There are currently no bullet objects."
+ ],
+ [
+  "当前没有已启用的 MOD 星球",
+  "No enabled mod planets"
+ ],
+ [
+  "当前没有生产计划。",
+  "There are currently no production plans."
+ ],
+ [
+  "当前没有自定义星球",
+  "No custom planets"
+ ],
+ [
+  "当前计划",
+  "Current plan"
+ ],
+ [
+  "当前：中文 · 已载入 游戏 / 模组词条 ",
+  "Current: Chinese · Game/Mod entry loaded "
+ ],
+ [
+  "形状绘制",
+  "Shape drawing"
+ ],
+ [
+  "影响地面",
+  "affect the ground"
+ ],
+ [
+  "影响空军",
+  "Impact on the Air Force"
+ ],
+ [
+  "循环播放",
+  "Loop play"
+ ],
+ [
+  "循环音效",
+  "Looping sound effects"
+ ],
+ [
+  "循环音量",
+  "loop volume"
+ ],
+ [
+  "忽略液体满溢",
+  "Ignore liquid overflow"
+ ],
+ [
+  "恒星",
+  "Star"
+ ],
+ [
+  "恢复时间",
+  "recovery time"
+ ],
+ [
+  "成本",
+  "cost"
+ ],
+ [
+  "我方：",
+  "Our side:"
+ ],
+ [
+  "战争迷雾",
+  "fog of war"
+ ],
+ [
+  "战争迷雾半径",
+  "fog of war radius"
+ ],
+ [
+  "打开地图",
+  "Open map"
+ ],
+ [
+  "打开文件夹",
+  "open folder"
+ ],
+ [
+  "找不到文件夹：",
+  "Folder not found:"
+ ],
+ [
+  "找不到模板：",
+  "Template not found:"
+ ],
+ [
+  "护甲",
+  "Armor"
+ ],
+ [
+  "拆除返还倍率",
+  "Disassembly return rate"
+ ],
+ [
+  "拖动排序中…",
+  "Drag sorting…"
+ ],
+ [
+  "拖动排序中… 目标：第 ",
+  "Drag sorting... Target: No. "
+ ],
+ [
+  "拖动旋转 · 点击区块",
+  "Drag to rotate · Click on the sector"
+ ],
+ [
+  "拖尾宽度",
+  "Trailing width"
+ ],
+ [
+  "拖尾概率",
+  "Tail probability"
+ ],
+ [
+  "拖尾特效",
+  "Trailing effects"
+ ],
+ [
+  "拖尾长度",
+  "Trailing length"
+ ],
+ [
+  "拖尾间隔",
+  "Trailing interval"
+ ],
+ [
+  "拖尾颜色",
+  "Trailing color"
+ ],
+ [
+  "持续伤害",
+  "sustained damage"
+ ],
+ [
+  "持续射击",
+  "continuous fire"
+ ],
+ [
+  "持续时间",
+  "duration"
+ ],
+ [
+  "持续激光",
+  "continuous laser"
+ ],
+ [
+  "按炮管内液体量与液体颜色绘制",
+  "Draw according to the amount of liquid in the barrel and the color of the liquid"
+ ],
+ [
+  "挖掘时间",
+  "Digging time"
+ ],
+ [
+  "挖掘等级",
+  "Excavation level"
+ ],
+ [
+  "掉落区半径",
+  "Drop zone radius"
+ ],
+ [
+  "控制器",
+  "controller"
+ ],
+ [
+  "描边",
+  "Stroke"
+ ],
+ [
+  "描边图标",
+  "stroke icon"
+ ],
+ [
+  "描述",
+  "Description"
+ ],
+ [
+  "提示：云层网格会随山峰高度自动抬高，不会插进地表。",
+  "Tip: The cloud grid will automatically rise with the height of the mountain and will not be inserted into the surface."
+ ],
+ [
+  "搜索…",
+  "search…"
+ ],
+ [
+  "搜索名称…",
+  "Search names…"
+ ],
+ [
+  "摇杆",
+  "Joystick"
+ ],
+ [
+  "收起 ▾",
+  "Collapse ▾"
+ ],
+ [
+  "攻击下层建筑",
+  "Attack substructure"
+ ],
+ [
+  "攻击地面",
+  "Targets ground"
+ ],
+ [
+  "攻击建筑",
+  "Targets blocks"
+ ],
+ [
+  "攻击治疗目标",
+  "Targets healing"
+ ],
+ [
+  "攻击空军",
+  "Targets air"
+ ],
+ [
+  "攻击范围",
+  "Range"
+ ],
+ [
+  "放射性",
+  "radioactivity"
+ ],
+ [
+  "放置重叠边距",
+  "Place overlapping margins"
+ ],
+ [
+  "效果",
+  "Effect"
+ ],
+ [
+  "敌方核心填满",
+  "Enemy core filled"
+ ],
+ [
+  "敌方核心建造半径",
+  "Enemy core construction radius"
+ ],
+ [
+  "敌方：",
+  "Enemy:"
+ ],
+ [
+  "散射",
+  "scattering"
+ ],
+ [
+  "散布",
+  "spread"
+ ],
+ [
+  "散布角",
+  "Inaccuracy"
+ ],
+ [
+  "数值调节",
+  "Numeric adjustment"
+ ],
+ [
+  "数字视图",
+  "digital view"
+ ],
+ [
+  "数字视图 · 点击编号选择区块",
+  "Number view · Click on the number to select the sector"
+ ],
+ [
+  "文件不是有效的星球导出文件。",
+  "File is not a valid planet export file."
+ ],
+ [
+  "文件来自更新的模组版本，部分内容可能被忽略。",
+  "The files are from a newer mod version, some content may be ignored."
+ ],
+ [
+  "文件格式不匹配：",
+  "File format mismatch:"
+ ],
+ [
+  "文件里没有星球数据。",
+  "There is no planet data in the file."
+ ],
+ [
+  "文件：",
+  "document:"
+ ],
+ [
+  "新",
+  "new"
+ ],
+ [
+  "新兵种",
+  "New unit"
+ ],
+ [
+  "新兵种 ",
+  "New unit "
+ ],
+ [
+  "新分类",
+  "New category"
+ ],
+ [
+  "新分类 ",
+  "New category "
+ ],
+ [
+  "新建",
+  "New "
+ ],
+ [
+  "新建兵种",
+  "New unit"
+ ],
+ [
+  "新建贴图",
+  "New texture"
+ ],
+ [
+  "新星球",
+  "new planet"
+ ],
+ [
+  "新视野",
+  "new horizons"
+ ],
+ [
+  "方块绘制",
+  "Block drawing"
+ ],
+ [
+  "方形贴图",
+  "Square texture"
+ ],
+ [
+  "旋转",
+  "rotate"
+ ],
+ [
+  "旋转偏移",
+  "Rotation offset"
+ ],
+ [
+  "旋转绘制",
+  "Rotate drawing"
+ ],
+ [
+  "旋转贴图",
+  "Rotate texture"
+ ],
+ [
+  "旋转速度",
+  "Rotate speed"
+ ],
+ [
+  "旋转部件贴图",
+  "Rotate part texture"
+ ],
+ [
+  "无",
+  "none"
+ ],
+ [
+  "无弹药",
+  "No ammo"
+ ],
+ [
+  "无法创建内容",
+  "Unable to create content"
+ ],
+ [
+  "无法创建空白",
+  "Can't create blank"
+ ],
+ [
+  "无法复制这个星球。",
+  "This planet cannot be replicated."
+ ],
+ [
+  "无法打开文件夹，请手动复制路径。",
+  "Unable to open the folder, please copy the path manually."
+ ],
+ [
+  "无法设置属性：",
+  "Unable to set property:"
+ ],
+ [
+  "无法设置：",
+  "Unable to set:"
+ ],
+ [
+  "无法读取该弹药",
+  "Unable to read this ammo"
+ ],
+ [
+  "无限资源",
+  "unlimited resources"
+ ],
+ [
+  "时间",
+  "time"
+ ],
+ [
+  "星形",
+  "star shape"
+ ],
+ [
+  "星环",
+  "Rings"
+ ],
+ [
+  "星环颜色",
+  "Ring color"
+ ],
+ [
+  "星球列表",
+  "Planet list"
+ ],
+ [
+  "星球半径（0.25 ~ 2.5）",
+  "Planet radius (0.25 ~ 2.5)"
+ ],
+ [
+  "星球名称",
+  "Planet name"
+ ],
+ [
+  "星球名称（复制星球，名称固定）",
+  "Planet name (copy the planet, the name is fixed)"
+ ],
+ [
+  "星球建筑规模渲染",
+  "Planet block scale rendering"
+ ],
+ [
+  "星球没有绘制地表，未写入 textures/surface.png。",
+  "The planet has no surface drawn and textures/surface.png is not written."
+ ],
+ [
+  "星球渲染失败",
+  "Planet rendering failed"
+ ],
+ [
+  "星球特性",
+  "Planet properties"
+ ],
+ [
+  "星球科技树：",
+  "Planet tech tree: "
+ ],
+ [
+  "星球自定义",
+  "Planet editor"
+ ],
+ [
+  "星球表面 · ",
+  "planet surface · "
+ ],
+ [
+  "星球表面已保存",
+  "Planet surface saved"
+ ],
+ [
+  "星球视图",
+  "planet view"
+ ],
+ [
+  "星球设置",
+  "Planet settings"
+ ],
+ [
+  "星球设置已保存",
+  "Planet settings saved"
+ ],
+ [
+  "星球配置",
+  "Planet configuration"
+ ],
+ [
+  "星球：",
+  "Planet: "
+ ],
+ [
+  "显示",
+  "Show"
+ ],
+ [
+  "显示名称",
+  "Display name"
+ ],
+ [
+  "显示尺寸",
+  "Display size"
+ ],
+ [
+  "显示属性",
+  "display properties"
+ ],
+ [
+  "显示弹药倍率",
+  "Display ammo multiplier"
+ ],
+ [
+  "显示流量",
+  "Show traffic"
+ ],
+ [
+  "显示速度",
+  "display speed"
+ ],
+ [
+  "更换兵种",
+  "Change unit"
+ ],
+ [
+  "更换替换贴图…",
+  "Replace texture…"
+ ],
+ [
+  "更换贴图…",
+  "Change texture…"
+ ],
+ [
+  "替换贴图",
+  "Replacement texture"
+ ],
+ [
+  "最大弹药",
+  "Max ammo"
+ ],
+ [
+  "最大热量效率",
+  "Max heat efficiency"
+ ],
+ [
+  "最大范围",
+  "maximum range"
+ ],
+ [
+  "最大连接数",
+  "Maximum number of connections"
+ ],
+ [
+  "最小射程",
+  "Minimum range"
+ ],
+ [
+  "最小音量",
+  "minimum volume"
+ ],
+ [
+  "最小预热",
+  "Minimum warm-up"
+ ],
+ [
+  "有阴影",
+  "There is a shadow"
+ ],
+ [
+  "未分配至星球科技树",
+  "Not assigned to a planet tech tree"
+ ],
+ [
+  "未命名星球",
+  "unnamed planet"
+ ],
+ [
+  "未添加",
+  "Not added"
+ ],
+ [
+  "未知",
+  "unknown"
+ ],
+ [
+  "未知来源",
+  "unknown source"
+ ],
+ [
+  "未知错误",
+  "unknown error"
+ ],
+ [
+  "未绑定地图",
+  "Unbound map"
+ ],
+ [
+  "未选择",
+  "Not selected"
+ ],
+ [
+  "本次导出包含 ",
+  "This export contains "
+ ],
+ [
+  "极高",
+  "extremely high"
+ ],
+ [
+  "柔和阴影",
+  "soft shadow"
+ ],
+ [
+  "标识 ",
+  "ID "
+ ],
+ [
+  "核心属性",
+  "core attributes"
+ ],
+ [
+  "核心焚烧物品",
+  "Core incineration items"
+ ],
+ [
+  "桥接宽度",
+  "bridge width"
+ ],
+ [
+  "检查放置范围",
+  "Check placement range"
+ ],
+ [
+  "榴霰弹",
+  "shrapnel"
+ ],
+ [
+  "模式",
+  "model"
+ ],
+ [
+  "模拟",
+  "Simulate"
+ ],
+ [
+  "模拟运行",
+  "Simulation"
+ ],
+ [
+  "模板绘制器",
+  "template painter"
+ ],
+ [
+  "模板绘制器贴图",
+  "Template painter texture"
+ ],
+ [
+  "模板装饰部件",
+  "Template decorative parts"
+ ],
+ [
+  "模板装饰部件轮廓",
+  "Template decorative part outline"
+ ],
+ [
+  "模板贴图",
+  "Template textures"
+ ],
+ [
+  "模板贴图关系（原版 / MOD 模板实际使用的其余贴图）",
+  "Template textures (all remaining textures used by the vanilla / mod template)"
+ ],
+ [
+  "模糊旋转",
+  "blur rotation"
+ ],
+ [
+  "橡皮",
+  "eraser"
+ ],
+ [
+  "武器",
+  "Weapons"
+ ],
+ [
+  "武器 ",
+  "Weapon "
+ ],
+ [
+  "武器列表",
+  "Weapon list"
+ ],
+ [
+  "武器模板贴图",
+  "Weapon template textures"
+ ],
+ [
+  "毁灭",
+  "destroy"
+ ],
+ [
+  "母星：",
+  "Home planet: "
+ ],
+ [
+  "母星：太阳",
+  "Home planet: Sun"
+ ],
+ [
+  "每个武器的子弹都可单独编辑；命中、状态、分裂等效果与建筑子弹相同。",
+  "Each weapon's bullets can be edited individually; effects such as hit, status, split, etc. are the same as block bullets."
+ ],
+ [
+  "每次射击弹药",
+  "Ammo per shot"
+ ],
+ [
+  "每次消耗弹药",
+  "Ammo consumed each time"
+ ],
+ [
+  "每行列数",
+  "Number of rows and columns"
+ ],
+ [
+  "每项需求右侧的「显示」勾选后，游戏内此条需求显示为 ???。",
+  "Tick “Show” on a requirement to display it as ??? in game."
+ ],
+ [
+  "气体",
+  "gas"
+ ],
+ [
+  "气泡绘制",
+  "Bubble drawing"
+ ],
+ [
+  "永久",
+  "permanent"
+ ],
+ [
+  "沙盒",
+  "sandbox"
+ ],
+ [
+  "没有匹配的科技",
+  "No matching tech"
+ ],
+ [
+  "没有匹配项",
+  "no match"
+ ],
+ [
+  "没有原版星球",
+  "No vanilla planets"
+ ],
+ [
+  "没有可复制的星球（已带 * 或已存在副本）。",
+  "There is no planet to copy (either with * or a copy already exists)."
+ ],
+ [
+  "没有可导出的星球。",
+  "There are no planets to export."
+ ],
+ [
+  "没有可打包的文件夹。",
+  "There are no folders to pack."
+ ],
+ [
+  "没有可添加的前置需求",
+  "No requirements available"
+ ],
+ [
+  "没有可用内容",
+  "No content available"
+ ],
+ [
+  "没有子文件夹，可直接选择当前文件夹。",
+  "There are no subfolders, you can directly select the current folder."
+ ],
+ [
+  "没有自定义内容。\n点「新建」创建空白内容，或点「原版内容」从原版 / MOD 复制。",
+  "No custom content.\nClick \"New\" to create blank content, or click \"Original Content\" to copy from vanilla/MOD."
+ ],
+ [
+  "没有选择导出文件夹。",
+  "There is no export folder selected."
+ ],
+ [
+  "沸点",
+  "boiling point"
+ ],
+ [
+  "油漆桶",
+  "paint bucket"
+ ],
+ [
+  "油漆桶颜色",
+  "paint bucket color"
+ ],
+ [
+  "治疗百分比",
+  "Treatment percentage"
+ ],
+ [
+  "治疗量",
+  "Treatment amount"
+ ],
+ [
+  "泄露抗性",
+  "Leakage resistance"
+ ],
+ [
+  "波次发送",
+  "Wave sending"
+ ],
+ [
+  "波次计时",
+  "Wave timing"
+ ],
+ [
+  "波次间隔",
+  "Wave interval"
+ ],
+ [
+  "泵液体绘制",
+  "pump liquid drawing"
+ ],
+ [
+  "消失分裂",
+  "disappear split"
+ ],
+ [
+  "消失特效",
+  "Disappearance effect"
+ ],
+ [
+  "消耗",
+  "consume"
+ ],
+ [
+  "消耗电力",
+  "consume electricity"
+ ],
+ [
+  "液体",
+  "Liquids"
+ ],
+ [
+  "液体传送管道",
+  "Liquid transfer pipe"
+ ],
+ [
+  "液体加速",
+  "liquid acceleration"
+ ],
+ [
+  "液体加速倍率",
+  "Liquid acceleration rate"
+ ],
+ [
+  "液体区域",
+  "liquid area"
+ ],
+ [
+  "液体子弹",
+  "liquid bullet"
+ ],
+ [
+  "液体容量",
+  "Liquid capacity"
+ ],
+ [
+  "液体属性",
+  "Liquid properties"
+ ],
+ [
+  "液体显示图层：按内含液体量与颜色绘制。",
+  "Liquid display layer: drawn according to the amount and color of the liquid contained."
+ ],
+ [
+  "液体显示贴图",
+  "Liquid display texture"
+ ],
+ [
+  "液体燃料",
+  "liquid fuel"
+ ],
+ [
+  "淡出绘制",
+  "fade out draw"
+ ],
+ [
+  "添加",
+  "Add"
+ ],
+ [
+  "添加兵种计划…",
+  "Add unit plan…"
+ ],
+ [
+  "添加失败（可能已存在）",
+  "Failed to add (may already exist)"
+ ],
+ [
+  "添加建造分类",
+  "Add build category"
+ ],
+ [
+  "添加弹药…",
+  "Add ammo…"
+ ],
+ [
+  "添加星球",
+  "Add planet"
+ ],
+ [
+  "添加材料",
+  "Add materials"
+ ],
+ [
+  "添加资源",
+  "Add resource"
+ ],
+ [
+  "添加需求",
+  "Add requirement"
+ ],
+ [
+  "清空",
+  "Clear"
+ ],
+ [
+  "清除",
+  "Clear"
+ ],
+ [
+  "清除解锁记录会影响全局研究进度，其他星球也会跟着回退。",
+  "Clearing the unlocking records will affect the global research progress, and other planets will also be rolled back."
+ ],
+ [
+  "温度",
+  "temperature"
+ ],
+ [
+  "游戏内星球区块列表里显示的威胁等级。",
+  "The threat level shown in the in-game planet sector list."
+ ],
+ [
+  "游戏显示语言",
+  "Game display language"
+ ],
+ [
+  "游戏机制",
+  "Mechanics"
+ ],
+ [
+  "溅射伤害",
+  "splash damage"
+ ],
+ [
+  "溅射半径",
+  "Sputter radius"
+ ],
+ [
+  "溅射按比例",
+  "Sputtering proportionally"
+ ],
+ [
+  "溅射穿透",
+  "Sputter penetration"
+ ],
+ [
+  "激光子弹",
+  "laser bullet"
+ ],
+ [
+  "激光范围",
+  "Laser range"
+ ],
+ [
+  "激活时间",
+  "activation time"
+ ],
+ [
+  "火炮弹",
+  "artillery shells"
+ ],
+ [
+  "火焰子弹",
+  "flame bullets"
+ ],
+ [
+  "火焰绘制",
+  "flame drawing"
+ ],
+ [
+  "炮口X偏移",
+  "Muzzle X offset"
+ ],
+ [
+  "炮口Y偏移",
+  "Muzzle Y offset"
+ ],
+ [
+  "炮塔",
+  "Turrets"
+ ],
+ [
+  "炮塔、钻机、传送带、管道、电力、防御、工厂、兵种建筑与其他：原版与 MOD 通用",
+  "Turrets, drills, conveyors, pipes, power, defense, factories, unit factories and more — vanilla and mod content"
+ ],
+ [
+  "炮塔属性",
+  "Turret stats"
+ ],
+ [
+  "炮塔绘制",
+  "Turret drawing"
+ ],
+ [
+  "炮塔运动 / 动画参数",
+  "Turret movement/animation parameters"
+ ],
+ [
+  "炮管",
+  "barrel"
+ ],
+ [
+  "炮管偏移",
+  "barrel offset"
+ ],
+ [
+  "炮管图层：随炮塔旋转；后坐力槽填 0、1… 对应轮流开火的炮管（Duo：0=左管、1=右管），-1 跟随整体后坐。",
+  "Barrel layer: rotates with the turret; the recoil slot is filled with 0, 1... corresponding to the barrels that fire in turn (Duo: 0=left barrel, 1=right barrel), -1 follows the overall recoil."
+ ],
+ [
+  "炮管帧序列（共 ",
+  "Gun barrel frame sequence (total "
+ ],
+ [
+  "炮管帧数 / 动画参数在导入自定义炮管贴图后生效。",
+  "Barrel frame count / animation options apply after importing a custom barrel texture."
+ ],
+ [
+  "炮管投影（预览阴影）",
+  "Barrel projection (preview shadow)"
+ ],
+ [
+  "炮管缩放",
+  "barrel scaling"
+ ],
+ [
+  "炮管贴图",
+  "Barrel texture"
+ ],
+ [
+  "炮管部件",
+  "barrel parts"
+ ],
+ [
+  "炮管部件（多管轮流后坐 / 开火）",
+  "Barrel parts (multiple barrels take turns to recoil/fire)"
+ ],
+ [
+  "炸弹",
+  "bomb"
+ ],
+ [
+  "点击图标选择；没有贴图的项目显示为 {hono}。",
+  "Click an icon to choose; entries without a texture show {hono}."
+ ],
+ [
+  "点击左侧星球上的区块。",
+  "Click on the sector on the left planet."
+ ],
+ [
+  "点击类别选中，再按「自定义列表」进入。",
+  "Select a category, then press “Custom list”."
+ ],
+ [
+  "点击类别选中，再按「自定义列表」进入；原版 / MOD 自带的类别不可删除。",
+  "Select a category, then press “Custom list”. Vanilla / mod categories cannot be deleted."
+ ],
+ [
+  "点燃扩散",
+  "ignite spread"
+ ],
+ [
+  "点燃数量",
+  "Light quantity"
+ ],
+ [
+  "点燃时长",
+  "ignition duration"
+ ],
+ [
+  "点燃概率",
+  "ignition probability"
+ ],
+ [
+  "点状子弹",
+  "point bullet"
+ ],
+ [
+  "烟雾特效",
+  "smoke effects"
+ ],
+ [
+  "热区",
+  "hot zone"
+ ],
+ [
+  "热区贴图",
+  "Heat texture"
+ ],
+ [
+  "热容",
+  "heat capacity"
+ ],
+ [
+  "热输入绘制",
+  "Heat input plot"
+ ],
+ [
+  "热量需求",
+  "Heat requirement"
+ ],
+ [
+  "热量颜色",
+  "heat color"
+ ],
+ [
+  "熔炉绘制",
+  "furnace drawing"
+ ],
+ [
+  "爆炸子弹",
+  "explosive bullets"
+ ],
+ [
+  "爆炸性",
+  "Explosive"
+ ],
+ [
+  "物品",
+  "Items"
+ ],
+ [
+  "物品传送带",
+  "Item conveyor belt"
+ ],
+ [
+  "物品前置需求",
+  "Item prerequisite"
+ ],
+ [
+  "物品容量",
+  "Item capacity"
+ ],
+ [
+  "物资",
+  "Items"
+ ],
+ [
+  "物资属性",
+  "Material properties"
+ ],
+ [
+  "特效",
+  "special effects"
+ ],
+ [
+  "特效概率",
+  "Special effect probability"
+ ],
+ [
+  "状态",
+  "Status"
+ ],
+ [
+  "状态、天气、物资、液体与游戏机制：原版与 MOD 通用",
+  "Statuses, weather, items, liquids and mechanics — vanilla and mod content"
+ ],
+ [
+  "状态属性",
+  "status attribute"
+ ],
+ [
+  "状态效果",
+  "Status effects"
+ ],
+ [
+  "状态时长",
+  "Status duration"
+ ],
+ [
+  "状态概率",
+  "state probability"
+ ],
+ [
+  "玩家可控",
+  "Player controllable"
+ ],
+ [
+  "环境音效",
+  "Ambient sound effects"
+ ],
+ [
+  "环境音量",
+  "ambient volume"
+ ],
+ [
+  "生产计划",
+  "production plan"
+ ],
+ [
+  "生命倍率",
+  "life multiplier"
+ ],
+ [
+  "生命值",
+  "Health"
+ ],
+ [
+  "生命缩放",
+  "life scaling"
+ ],
+ [
+  "生存",
+  "Survive"
+ ],
+ [
+  "生存：正常波次，防守并发展。\n沙盒：无限资源并暂停波次，适合建造测试。\n进攻：暂停防守波次，以主动摧毁敌方核心为目标。",
+  "Survival: Normal waves, defend and thrive.\nSandbox: unlimited resources and paused waves, suitable for building testing.\nOffense: Pause the defensive wave and aim to actively destroy the enemy's core."
+ ],
+ [
+  "生成",
+  "generate"
+ ],
+ [
+  "生成 / 导入",
+  "Build/Import"
+ ],
+ [
+  "生成颜色 1",
+  "Generate color 1"
+ ],
+ [
+  "生成颜色 2",
+  "Generate color 2"
+ ],
+ [
+  "由自定义工坊创建。",
+  "Created by a custom workshop."
+ ],
+ [
+  "由自定义工坊导出的 JSON 星球模组；可直接编辑 content/ 下的 JSON、maps/ 地图与 textures/ 纹理。",
+  "JSON planet mod exported by the custom workshop; JSON, maps/ maps and textures/ textures under content/ can be directly edited."
+ ],
+ [
+  "电力",
+  "Power"
+ ],
+ [
+  "电弧熔炉绘制",
+  "arc furnace drawing"
+ ],
+ [
+  "电荷",
+  "charge"
+ ],
+ [
+  "画笔",
+  "brush"
+ ],
+ [
+  "画笔、橡皮、油漆桶直接绘制 · 云层 / 大气层颜色可调",
+  "Draw directly with a brush, eraser, and paint bucket · Adjustable cloud/atmosphere colors"
+ ],
+ [
+  "画笔颜色",
+  "brush color"
+ ],
+ [
+  "目标优先级",
+  "Goal priority"
+ ],
+ [
+  "相位使用时间",
+  "Phase usage time"
+ ],
+ [
+  "相位范围加成",
+  "Phase range bonus"
+ ],
+ [
+  "瞄准速度",
+  "aiming speed"
+ ],
+ [
+  "矿物显示贴图",
+  "Mineral display texture"
+ ],
+ [
+  "矿脉缩放",
+  "vein scaling"
+ ],
+ [
+  "矿脉阈值",
+  "vein threshold"
+ ],
+ [
+  "研究中",
+  "In research"
+ ],
+ [
+  "研究中，未完成",
+  "Under research, not yet available"
+ ],
+ [
+  "研究前置条件",
+  "Research prerequisites"
+ ],
+ [
+  "研究资源需求",
+  "Research resources"
+ ],
+ [
+  "硬度",
+  "hardness"
+ ],
+ [
+  "硬度倍率",
+  "Hardness ratio"
+ ],
+ [
+  "硬度挖掘倍率",
+  "Hardness excavation magnification"
+ ],
+ [
+  "确定",
+  "Sure"
+ ],
+ [
+  "确定删除「",
+  "Confirm to delete \""
+ ],
+ [
+  "确定删除建造分类「",
+  "Confirm to delete the construction category \""
+ ],
+ [
+  "确认",
+  "Confirm"
+ ],
+ [
+  "确认重置",
+  "Confirm reset"
+ ],
+ [
+  "碰撞",
+  "collision"
+ ],
+ [
+  "碰撞友军",
+  "Collision with friendly forces"
+ ],
+ [
+  "碰撞地面",
+  "hit the ground"
+ ],
+ [
+  "碰撞尺寸",
+  "collision size"
+ ],
+ [
+  "碰撞方块",
+  "collision block"
+ ],
+ [
+  "碰撞空军",
+  "collision air force"
+ ],
+ [
+  "禁用单位上限",
+  "Disable unit cap"
+ ],
+ [
+  "禁用重叠检查",
+  "Disable overlap checking"
+ ],
+ [
+  "科技介绍",
+  "Tech info"
+ ],
+ [
+  "科技内容全部不可用，已回退为原版科技树。",
+  "All technological content is unavailable and has been reverted to the original technology tree."
+ ],
+ [
+  "科技前置",
+  "Prerequisites"
+ ],
+ [
+  "科技前置需求",
+  "Tech prerequisite"
+ ],
+ [
+  "科技已保存；如果建造菜单未刷新，请重新进入区块或重启游戏。",
+  "The technology has been saved; if the build menu does not refresh, please re-enter the sector or restart the game."
+ ],
+ [
+  "科技树中不显示（即引用）",
+  "Hidden (reference only)"
+ ],
+ [
+  "科技树中显示",
+  "Shown in tech tree"
+ ],
+ [
+  "科技树状态：已加入 · 不显示（即引用）",
+  "Tech tree status: added · hidden (reference only)"
+ ],
+ [
+  "科技树状态：已加入 · 科技树中显示",
+  "Tech tree status: added · shown in tree"
+ ],
+ [
+  "科技树状态：未加入",
+  "Tech tree status: not added"
+ ],
+ [
+  "科技树：",
+  "Technology tree:"
+ ],
+ [
+  "科技类别",
+  "Tech category"
+ ],
+ [
+  "科技选择",
+  "Technology options"
+ ],
+ [
+  "科技选择 · ",
+  "Tech selection · "
+ ],
+ [
+  "科技选择与显示\n请先选择科技类别（物品 / 建筑 / 兵种 / 地图）。",
+  "Tech selection & display\nFirst choose a tech category (Items / Blocks / Units / Maps)."
+ ],
+ [
+  "移动速度",
+  "Movement speed"
+ ],
+ [
+  "移除",
+  "Remove"
+ ],
+ [
+  "移除自定义外观",
+  "Remove custom appearance"
+ ],
+ [
+  "程序化部件（无独立贴图）",
+  "Procedural parts (no texture)"
+ ],
+ [
+  "穿墙",
+  "through walls"
+ ],
+ [
+  "穿透",
+  "penetrate"
+ ],
+ [
+  "穿透上限",
+  "Penetration upper limit"
+ ],
+ [
+  "穿透伤害衰减",
+  "Penetrating damage falloff"
+ ],
+ [
+  "穿透后消失",
+  "Disappears after penetration"
+ ],
+ [
+  "穿透建筑",
+  "Penetrate the block"
+ ],
+ [
+  "穿透特效",
+  "Penetration effects"
+ ],
+ [
+  "窗口内为真实游戏渲染与运行：建筑使用自身的 updateTile 与 draw()，支持模板的多层贴图与动画；钻机下方矿物可在上方切换。",
+  "The real game is rendered and run in the window: the block uses its own updateTile and draw(), and supports multi-layer textures and animations of the template; the minerals below the drill rig can be switched above."
+ ],
+ [
+  "窗口内为真实游戏渲染与运行：拖动右侧摇杆瞄准并开火，松手待机。弹药和冷却液在窗口外调整。",
+  "The real game is rendered and run in the window: drag the right joystick to aim and fire, then let go and wait. Ammo and coolant are adjusted outside the window."
+ ],
+ [
+  "窗口内为真实游戏渲染与运行：拖动右侧摇杆瞄准并开火，松手待机。弹药在窗口外调整。",
+  "The real game is rendered and run in the window: drag the right joystick to aim and fire, then let go and wait. Ammo is adjusted outside the window."
+ ],
+ [
+  "窗口内为真实游戏渲染与运行：液体炮塔无需冷却液；液体显示贴图会按内含液体量显示颜色。拖动右侧摇杆瞄准并开火，松手待机。",
+  "The window is a real game rendering and running: the liquid turret does not require coolant; the liquid display texture will display the color according to the amount of liquid contained. Drag the right joystick to aim and fire, then release and wait."
+ ],
+ [
+  "窗口大小",
+  "window size"
+ ],
+ [
+  "立即消失",
+  "disappear immediately"
+ ],
+ [
+  "笔刷半径",
+  "Brush radius"
+ ],
+ [
+  "笔刷边缘不透明度",
+  "Brush edge opacity"
+ ],
+ [
+  "箱子",
+  "box"
+ ],
+ [
+  "类别名称",
+  "Category name"
+ ],
+ [
+  "类别设置",
+  "Category settings"
+ ],
+ [
+  "类型 / 目标",
+  "Type/Target"
+ ],
+ [
+  "类型：卫星（绕行星）",
+  "Type: Satellite (orbiting planet)"
+ ],
+ [
+  "类型：行星（绕恒星）",
+  "Type: Planet (orbiting a star)"
+ ],
+ [
+  "粒子间距",
+  "Particle distance"
+ ],
+ [
+  "粘度",
+  "viscosity"
+ ],
+ [
+  "精确延迟",
+  "precise delay"
+ ],
+ [
+  "绑定区块检查",
+  "Sector binding check"
+ ],
+ [
+  "绕圈半径",
+  "Circle radius"
+ ],
+ [
+  "绘制",
+  "draw"
+ ],
+ [
+  "绘制尺寸",
+  "Draw size"
+ ],
+ [
+  "绘制工具",
+  "drawing tools"
+ ],
+ [
+  "绘制矿物",
+  "draw minerals"
+ ],
+ [
+  "绘制箭头",
+  "draw arrow"
+ ],
+ [
+  "绘制颜色",
+  "draw color"
+ ],
+ [
+  "绝缘",
+  "insulation"
+ ],
+ [
+  "编织绘制",
+  "braid drawing"
+ ],
+ [
+  "编辑",
+  "edit"
+ ],
+ [
+  "编辑子弹",
+  "edit bullet"
+ ],
+ [
+  "编辑子弹属性",
+  "Edit bullet properties"
+ ],
+ [
+  "编辑建造分类",
+  "Edit build category"
+ ],
+ [
+  "编辑颜色",
+  "Edit colors"
+ ],
+ [
+  "缩放",
+  "Zoom"
+ ],
+ [
+  "缩放寿命",
+  "Scaling life"
+ ],
+ [
+  "缩放速度",
+  "Zoom speed"
+ ],
+ [
+  "缴械",
+  "Disarm"
+ ],
+ [
+  "翻转贴图",
+  "Flip texture"
+ ],
+ [
+  "脉冲形状",
+  "pulse shape"
+ ],
+ [
+  "自动",
+  "automatic"
+ ],
+ [
+  "自动生成",
+  "Automatically generated"
+ ],
+ [
+  "自动索敌",
+  "Automatically detect enemies"
+ ],
+ [
+  "自动（按原版 / MOD 类型）",
+  "Automatic (vanilla / mod type)"
+ ],
+ [
+  "自定义",
+  "Custom "
+ ],
+ [
+  "自定义兵种",
+  "Custom units"
+ ],
+ [
+  "自定义兵种类别选择",
+  "Custom unit categories"
+ ],
+ [
+  "自定义兵种：",
+  "Custom units: "
+ ],
+ [
+  "自定义列表",
+  "Custom list"
+ ],
+ [
+  "自定义建筑",
+  "Custom blocks"
+ ],
+ [
+  "自定义建筑 · ",
+  "Custom blocks · "
+ ],
+ [
+  "自定义建筑类别选择",
+  "Custom block categories"
+ ],
+ [
+  "自定义建筑：",
+  "Custom blocks: "
+ ],
+ [
+  "自定义星球",
+  "Custom planets"
+ ],
+ [
+  "自定义星球区块",
+  "Custom planet sector"
+ ],
+ [
+  "自定义星球科技树 · 可任选建筑 / 兵种，也可一键加入整个星球的科技",
+  "Customized planet technology tree · You can choose any block/unit, or add the entire planet’s technology with one click"
+ ],
+ [
+  "自定义科技树",
+  "Custom Tech Tree"
+ ],
+ [
+  "自定义科技树已保存",
+  "Custom tech tree saved"
+ ],
+ [
+  "自定义类别会出现在游戏内建造栏；未解锁时由星球科技树控制。",
+  "Custom categories appear in the in-game build bar; unlocks are controlled by the planet tech tree."
+ ],
+ [
+  "自定义阴影",
+  "custom shadow"
+ ],
+ [
+  "自定义阴影贴图",
+  "Custom shadow texture"
+ ],
+ [
+  "自定义：",
+  "Custom: "
+ ],
+ [
+  "色彩",
+  "color"
+ ],
+ [
+  "范围",
+  "scope"
+ ],
+ [
+  "蓄力时移动",
+  "Move while charging"
+ ],
+ [
+  "蓄力时装填",
+  "Refill when charging"
+ ],
+ [
+  "蓄力特效",
+  "Charge effects"
+ ],
+ [
+  "蓄力音效",
+  "Charge sound effect"
+ ],
+ [
+  "行星",
+  "Planet"
+ ],
+ [
+  "裁剪尺寸",
+  "Crop size"
+ ],
+ [
+  "装填",
+  "Reload"
+ ],
+ [
+  "装填 ",
+  "reload "
+ ],
+ [
+  "装填 / 间隔",
+  "Reload / interval"
+ ],
+ [
+  "装填倍率",
+  "Reload multiplier"
+ ],
+ [
+  "装填时间",
+  "Reload"
+ ],
+ [
+  "装饰图层：固定在底座位置，不随炮管旋转。",
+  "Decorative layer: fixed at the base and does not rotate with the barrel."
+ ],
+ [
+  "装饰贴图",
+  "Decorative texture"
+ ],
+ [
+  "装饰部件",
+  "decorative parts"
+ ],
+ [
+  "视图",
+  "view"
+ ],
+ [
+  "视野范围",
+  "Field of view"
+ ],
+ [
+  "解压后就是完整的 MOD 文件夹（mod.hjson / content / maps / textures / README.md）。",
+  "After unzipping, it is the complete MOD folder (mod.hjson/content/maps/textures/README.md)."
+ ],
+ [
+  "解除绑定",
+  "Unbind"
+ ],
+ [
+  "警告",
+  "warn"
+ ],
+ [
+  "计划中的兵种可以是原版兵种，也可以是「自定义兵种」中创建的兵种。",
+  "The planned units can be the original units or the units created in \"Customized Units\"."
+ ],
+ [
+  "设为出生区块",
+  "Set as starting sector"
+ ],
+ [
+  "设置",
+  "set up"
+ ],
+ [
+  "设置 ▸",
+  "Settings ▸"
+ ],
+ [
+  "该兵种没有武器。",
+  "This unit has no weapons."
+ ],
+ [
+  "该内容不是兵种。",
+  "This content is not a unit."
+ ],
+ [
+  "该地图中没有任何核心。\n\n星球队伍：我方 ",
+  "There are no cores in this map.\n\nPlanet team: Our side "
+ ],
+ [
+  "该地图中没有我方队伍（",
+  "There is no team on this map ("
+ ],
+ [
+  "该地图没有敌方队伍（",
+  "There are no enemy teams on this map ("
+ ],
+ [
+  "该建筑没有弹药或子弹属性。",
+  "This block has no ammo or bullet properties."
+ ],
+ [
+  "该武器没有子弹",
+  "This weapon has no bullets"
+ ],
+ [
+  "该炮塔需要冷却液；冷却后的数值提升由 coolantMultiplier 控制。",
+  "This turret requires coolant; the numerical increase after cooldown is controlled by coolantMultiplier."
+ ],
+ [
+  "详情",
+  "Details"
+ ],
+ [
+  "语言翻译 / Language",
+  "Language translation / Language"
+ ],
+ [
+  "请先在左侧选择一个科技。",
+  "First select a tech on the left."
+ ],
+ [
+  "请先打开地图编辑器。",
+  "Please open the map editor first."
+ ],
+ [
+  "请先进入一个对局，再回到这里调整当前对局规则。",
+  "Please enter a game first, and then come back here to adjust the rules of the current game."
+ ],
+ [
+  "请先选择一个项目",
+  "Choose an item first"
+ ],
+ [
+  "请填写星球名称。",
+  "Please fill in the name of the planet."
+ ],
+ [
+  "请输入类别名称",
+  "Please enter a category name"
+ ],
+ [
+  "请选择 ZIP 保存位置…",
+  "Please select a ZIP save location…"
+ ],
+ [
+  "请选择保存位置…",
+  "Please select a save location…"
+ ],
+ [
+  "请选择左侧的内容，或点击「新建」创建自定义内容。",
+  "Please select content on the left, or click \"New\" to create custom content."
+ ],
+ [
+  "读取失败：",
+  "Read failed:"
+ ],
+ [
+  "调整颜色或浓度后，星球上的云层会立即变色。\n点击「保存」写入星球配置；「返回」放弃本次修改。",
+  "After adjusting the color or intensity, the clouds on the planet will immediately change color.\nClick \"Save\" to write the planet configuration; \"Return\" to discard this modification."
+ ],
+ [
+  "调色盘",
+  "color palette"
+ ],
+ [
+  "质量驱动器弹",
+  "mass drive bomb"
+ ],
+ [
+  "贴图",
+  "Texture"
+ ],
+ [
+  "贴图 ▸",
+  "Texture ▸"
+ ],
+ [
+  "贴图 ▾",
+  "Texture ▾"
+ ],
+ [
+  "贴图关系",
+  "Texture layers"
+ ],
+ [
+  "贴图动画",
+  "Textures & Animation"
+ ],
+ [
+  "路径已复制",
+  "Path copied"
+ ],
+ [
+  "路径无效",
+  "Invalid path"
+ ],
+ [
+  "身份",
+  "identity"
+ ],
+ [
+  "轨道半径（世界单位，-1 = 自动）",
+  "Orbital radius (world units, -1 = automatic)"
+ ],
+ [
+  "轨道炮弹",
+  "orbital cannon"
+ ],
+ [
+  "轮廓",
+  "contour"
+ ],
+ [
+  "轮廓贴图",
+  "Outline texture"
+ ],
+ [
+  "载荷容量",
+  "load capacity"
+ ],
+ [
+  "载荷爆炸",
+  "payload explosion"
+ ],
+ [
+  "输入文件夹路径",
+  "Enter folder path"
+ ],
+ [
+  "输出",
+  "output"
+ ],
+ [
+  "输出电力",
+  "Output power"
+ ],
+ [
+  "输出速率",
+  "Output rate"
+ ],
+ [
+  "边缘贴图",
+  "Edge texture"
+ ],
+ [
+  "返回",
+  "Back"
+ ],
+ [
+  "这个区块还没有绑定地图。",
+  "There is no map bound to this sector yet."
+ ],
+ [
+  "这个文件夹本身就是一个 Mindustry JSON 内容模组，不需要写 Java 代码。\n\n",
+  "This folder itself is a Mindustry JSON content mod and does not require writing Java code.\n\n"
+ ],
+ [
+  "这些参数影响炮塔旋转 / 后坐 / 预热 / 热区动画，会同步反映到上方模拟与游戏内显示。",
+  "These parameters affect the turret rotation/recoil/warm-up/hot zone animation, which will be reflected in the upper simulation and in-game display simultaneously."
+ ],
+ [
+  "这里还没有自定义内容。\n点击右侧「导入原版」或「新建」开始制作。",
+  "No custom content here yet.\nUse “Import from vanilla” or “New” on the right to start."
+ ],
+ [
+  "进攻",
+  "attack"
+ ],
+ [
+  "进攻模式",
+  "Offensive mode"
+ ],
+ [
+  "连接范围",
+  "Connection range"
+ ],
+ [
+  "连锁闪电",
+  "chain lightning"
+ ],
+ [
+  "追踪范围",
+  "Tracking range"
+ ],
+ [
+  "选中尺寸",
+  "Select size"
+ ],
+ [
+  "选择",
+  "choose"
+ ],
+ [
+  "选择 ",
+  "choose "
+ ],
+ [
+  "选择下方矿物",
+  "Select a mineral below"
+ ],
+ [
+  "选择中文后，游戏、已安装模组与自定义内容里显示的英文会自动切换为中文。离线读取本机自带的官方中英文本，不联网。",
+  "After selecting Chinese, the English displayed in the game, installed mods and custom content will automatically switch to Chinese. Read the official Chinese and English texts that come with this machine offline, without being connected to the Internet."
+ ],
+ [
+  "选择保存位置（ZIP）…",
+  "Select save location (ZIP)…"
+ ],
+ [
+  "选择其他文件夹…",
+  "Select another folder…"
+ ],
+ [
+  "选择冷却液",
+  "Select coolant"
+ ],
+ [
+  "选择分类",
+  "Choose category"
+ ],
+ [
+  "选择地图前置需求",
+  "Choose map prerequisite"
+ ],
+ [
+  "选择地图绑定",
+  "Select map binding"
+ ],
+ [
+  "选择导出位置",
+  "Select export location"
+ ],
+ [
+  "选择导出文件夹",
+  "Select export folder"
+ ],
+ [
+  "选择导出格式",
+  "Select export format"
+ ],
+ [
+  "选择弹药",
+  "Select ammo"
+ ],
+ [
+  "选择弹药物品 / 液体",
+  "Select ammo item/liquid"
+ ],
+ [
+  "选择当前文件夹",
+  "Select current folder"
+ ],
+ [
+  "选择星球",
+  "Choose a planet"
+ ],
+ [
+  "选择物品前置需求",
+  "Choose item prerequisite"
+ ],
+ [
+  "选择物资",
+  "Select supplies"
+ ],
+ [
+  "选择特效",
+  "Select effects"
+ ],
+ [
+  "选择生产兵种",
+  "Select unit"
+ ],
+ [
+  "选择研究资源",
+  "Choose research resource"
+ ],
+ [
+  "选择科技前置需求",
+  "Choose tech prerequisite"
+ ],
+ [
+  "选择要绑定的地图",
+  "Select the map to bind"
+ ],
+ [
+  "选择要编辑的星球，或创建新的行星 / 卫星",
+  "Select a planet to edit, or create a new planet/moon"
+ ],
+ [
+  "选择要编辑科技树的星球",
+  "Choose a planet whose tech tree to edit"
+ ],
+ [
+  "选择贴图目标",
+  "Choose texture target"
+ ],
+ [
+  "选择音效",
+  "Select sound effect"
+ ],
+ [
+  "透明度",
+  "transparency"
+ ],
+ [
+  "通用模板贴图",
+  "Common template textures"
+ ],
+ [
+  "速度",
+  "speed"
+ ],
+ [
+  "速度倍率",
+  "speed multiplier"
+ ],
+ [
+  "速度变化",
+  "speed change"
+ ],
+ [
+  "速度随机",
+  "Velocity random"
+ ],
+ [
+  "逻辑",
+  "logic"
+ ],
+ [
+  "逻辑可控",
+  "Logically controllable"
+ ],
+ [
+  "逻辑可配置",
+  "Logic configurable"
+ ],
+ [
+  "部件",
+  "part"
+ ],
+ [
+  "采矿等级",
+  "mining grade"
+ ],
+ [
+  "采矿范围",
+  "Mining scope"
+ ],
+ [
+  "采矿速度",
+  "mining speed"
+ ],
+ [
+  "重建成本",
+  "reconstruction cost"
+ ],
+ [
+  "重新扫描翻译库",
+  "Rescan translation library"
+ ],
+ [
+  "重置科技解锁",
+  "Reset technology unlock"
+ ],
+ [
+  "钻机",
+  "Drills"
+ ],
+ [
+  "钻机属性",
+  "Rig properties"
+ ],
+ [
+  "镜像",
+  "mirror"
+ ],
+ [
+  "闪电",
+  "lightning"
+ ],
+ [
+  "闪电伤害",
+  "lightning damage"
+ ],
+ [
+  "闪电子弹",
+  "lightning bullet"
+ ],
+ [
+  "闪电数量",
+  "Number of lightning"
+ ],
+ [
+  "闪电长度",
+  "lightning length"
+ ],
+ [
+  "闪电长度随机",
+  "Lightning length is random"
+ ],
+ [
+  "闪电颜色",
+  "lightning color"
+ ],
+ [
+  "间隔伤害",
+  "interval damage"
+ ],
+ [
+  "间隔伤害时间",
+  "interval damage time"
+ ],
+ [
+  "间隔伤害穿透",
+  "interval damage penetration"
+ ],
+ [
+  "间隔时间",
+  "Interval time"
+ ],
+ [
+  "队伍",
+  "Team"
+ ],
+ [
+  "队伍会同步到本星球所有区块。\n区块规则（生存/沙盒/进攻、难度、核心填满、无限资源）请在星图页「区块规则设置」中调整。",
+  "The team will be synchronized to all sectors on this planet.\nPlease adjust the sector rules (survival/sandbox/offense, difficulty, core filling, unlimited resources) in the \"sector Rules Settings\" on the star chart page."
+ ],
+ [
+  "队伍色贴图",
+  "Team color texture"
+ ],
+ [
+  "队伍颜色覆盖层",
+  "Team color overlay"
+ ],
+ [
+  "防御",
+  "Defense"
+ ],
+ [
+  "防空炮弹",
+  "anti-aircraft shells"
+ ],
+ [
+  "阴影贴图",
+  "Shadow texture"
+ ],
+ [
+  "阴影高度（-1 自动）",
+  "Elevation (-1 auto)"
+ ],
+ [
+  "阻力",
+  "resistance"
+ ],
+ [
+  "阻力倍率",
+  "Resistance multiplier"
+ ],
+ [
+  "阿斯特拉",
+  "Astra"
+ ],
+ [
+  "降落核心",
+  "drop core"
+ ],
+ [
+  "限制水洼",
+  "Limit puddles"
+ ],
+ [
+  "随炮塔热量发光",
+  "Glows with turret heat"
+ ],
+ [
+  "随炮管旋转，绘制在炮管上方",
+  "Rotates with the barrel and is drawn above the barrel"
+ ],
+ [
+  "隐藏",
+  "hide"
+ ],
+ [
+  "难度展示",
+  "Difficulty display"
+ ],
+ [
+  "需要更新",
+  "Update"
+ ],
+ [
+  "震动",
+  "shock"
+ ],
+ [
+  "面积：272 区块（标准）",
+  "Area: 272 sectors (standard)"
+ ],
+ [
+  "面积：812 区块（大型）",
+  "Area: 812 sectors (Large)"
+ ],
+ [
+  "面积：92 区块（小型）",
+  "Area: 92 sectors (small)"
+ ],
+ [
+  "音效",
+  "Sound effects"
+ ],
+ [
+  "音调上限",
+  "pitch upper limit"
+ ],
+ [
+  "音调下限",
+  "lower pitch limit"
+ ],
+ [
+  "音量",
+  "volume"
+ ],
+ [
+  "音量摆动幅度",
+  "Volume swing range"
+ ],
+ [
+  "音量摆动速度",
+  "Volume swing speed"
+ ],
+ [
+  "顶层贴图",
+  "Top texture"
+ ],
+ [
+  "顶部贴图",
+  "Top texture"
+ ],
+ [
+  "项",
+  "item"
+ ],
+ [
+  "预测目标",
+  "predicted target"
+ ],
+ [
+  "预热保持时间",
+  "Preheat hold time"
+ ],
+ [
+  "预热速度",
+  "Warmup speed"
+ ],
+ [
+  "预览阴影贴图",
+  "Preview shadow texture"
+ ],
+ [
+  "颜色",
+  "color"
+ ],
+ [
+  "颜色改变会立即预览；保存后才写入星球配置。",
+  "Color changes are previewed immediately; planet configuration is written after saving."
+ ],
+ [
+  "颜色用色块打开调色盘 · 保存后立即刷新外观",
+  "Color Open the palette with color blocks · Refresh the appearance immediately after saving"
+ ],
+ [
+  "颜色预览",
+  "Color preview"
+ ],
+ [
+  "额外寿命",
+  "Extra lifetime"
+ ],
+ [
+  "额外贴图（从上到下，越靠上越后绘制；按住空白处或 ≡ 拖动调整顺序）",
+  "Additional textures (drawn from top to bottom, from top to back; press and hold the blank space or ≡ drag to adjust the order)"
+ ],
+ [
+  "额外速度",
+  "Extra velocity"
+ ],
+ [
+  "飞行",
+  "flight"
+ ],
+ [
+  "饱和",
+  "saturation"
+ ],
+ [
+  "首发延迟",
+  "First shot delay"
+ ],
+ [
+  "高光",
+  "Highlights"
+ ],
+ [
+  "高度",
+  "high"
+ ],
+ [
+  "黑色窗口内为实时开火/待机模拟；弹药与冷却液在窗口外调整。冷却液会降低炮塔热量并略微提高射速。",
+  "The black window is the real-time firing/standby simulation; ammo and coolant are adjusted outside the window. Coolant reduces turret heat and slightly increases the rate of fire."
+ ],
+ [
+  "默认命令",
+  "Default command"
+ ],
+ [
+  "默认矿",
+  "Default mine"
+ ],
+ [
+  "默认绘制",
+  "Draw by default"
+ ],
+ [
+  "默认：",
+  "Default: "
+ ],
+ [
+  "齐射数量",
+  "Shots"
+ ],
+ [
+  "齐射间隔",
+  "Shot delay"
+ ],
+ [
+  "（使用模板原贴图）",
+  "(uses the template's texture)"
+ ],
+ [
+  "（原版 / 模板贴图）",
+  "(vanilla / template texture)"
+ ],
+ [
+  "（原版 / 模板贴图，1 帧）",
+  "(vanilla / template texture, 1 frame)"
+ ],
+ [
+  "（无描述）",
+  "(No description)"
+ ],
+ [
+  "（无贴图）",
+  "(no texture)"
+ ],
+ [
+  "（未设置）",
+  "(not set)"
+ ],
+ [
+  "（空）",
+  "(empty)"
+ ],
+ [
+  "（自动）",
+  "(automatic)"
+ ],
+ [
+  "（自定义）",
+  "(customized)"
+ ],
+ [
+  "）的核心。\n\n地图内核心队伍：",
+  ") core.\n\nCore team in the map:"
+ ],
+ [
+  "）的核心，进攻模式不可用，将被回退为生存。\n\n地图内核心队伍：",
+  ") core, offensive mode is unavailable and will fall back to survival.\n\nCore team in the map:"
+ ],
+ [
+  "；先点选一项，再按右侧「编辑」或「删除该项」。",
+  "; First click on an item, then click \"Edit\" or \"Delete this item\" on the right."
+ ]
+]
